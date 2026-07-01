@@ -1,0 +1,843 @@
+canonical_identifier: bkk:krp/KR6l0013/v1
+canonical_location: https://kanripo.org/bkk/KR6l0013/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 舍利弗阿毘曇論
+  identifiers:
+    alt_id:
+    - T28n1548
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T28/T28n1548.xml
+    old_id: T28n1548
+  edition:
+    short: bkk
+editions:
+- short: 聖
+  label: 聖
+  source_xml_id: wit1
+- short: 明
+  label: 明
+  source_xml_id: wit2
+- short: 宋
+  label: 宋
+  source_xml_id: wit3
+- short: 元
+  label: 元
+  source_xml_id: wit4
+- short: 宮
+  label: 宮
+  source_xml_id: wit5
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 聖乙
+  label: 聖乙
+  source_xml_id: wit7
+- short: 磧-CB
+  label: 磧-CB
+  source_xml_id: wit8
+- short: 麗-CB
+  label: 麗-CB
+  source_xml_id: wit6
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6l0013_000.yaml, hash: 'sha256:f81d91df27866f9b72896ccda2e98ebe2dd7d864d0744f8f516f71219b7f47c9'}
+  - {seq: 1, filename: KR6l0013_001.yaml, hash: 'sha256:c28868926c37ed785021e581ece34e82f11b7b1f81dcb8ae12a599a70757b4cf'}
+  - {seq: 2, filename: KR6l0013_002.yaml, hash: 'sha256:b6893dd0ae9e9882c8d567db62e13e32a9a3ba62ff7f67878686222e07a796d7'}
+  - {seq: 3, filename: KR6l0013_003.yaml, hash: 'sha256:9908ab98600f2b127a6add158546927d0a01526909e488ff26a4c0194d84515a'}
+  - {seq: 4, filename: KR6l0013_004.yaml, hash: 'sha256:def7d651bcc6794a864ec590121997cfc6633e12917dec8823cb3e771f37fa92'}
+  - {seq: 5, filename: KR6l0013_005.yaml, hash: 'sha256:b273b17ea0ebe1a5f0c7aa964272b3ef14454f1f23136d49c4fdf82461256d15'}
+  - {seq: 6, filename: KR6l0013_006.yaml, hash: 'sha256:1446472771a6468ff2394f0d1b791047bff7ae7b28f911ef8e3187de0bc4ab53'}
+  - {seq: 7, filename: KR6l0013_007.yaml, hash: 'sha256:e275e653a0c351ec38dc13b875d138c931f8daadfb244f467daf730341aacc73'}
+  - {seq: 8, filename: KR6l0013_008.yaml, hash: 'sha256:053917f82b996545583116bf51dc0662152832a32bcc48f90de4a1c7f22cbbac'}
+  - {seq: 9, filename: KR6l0013_009.yaml, hash: 'sha256:b5fa386d0e7d18443d91c6adae221168760f760a61320d974a8594908d2f250a'}
+  - {seq: 10, filename: KR6l0013_010.yaml, hash: 'sha256:3d94727b2ee198297044ef87633286cd85793aaf90e5668474dc7c42898aa48b'}
+  - {seq: 11, filename: KR6l0013_011.yaml, hash: 'sha256:3da46711af8957f01f756db4a3207031774ee12dd057517300d266e6a03ca159'}
+  - {seq: 12, filename: KR6l0013_012.yaml, hash: 'sha256:a6c6dd11d32f80fdfaccd7d341a38873781cffea2f6976ef06658e82bc30c653'}
+  - {seq: 13, filename: KR6l0013_013.yaml, hash: 'sha256:838bc65fd6d1120ce69685dcde5728e860cfc80090b6c5c0230135f407e73c7e'}
+  - {seq: 14, filename: KR6l0013_014.yaml, hash: 'sha256:9161c8fd92d2c0fff6b16681ffa4685c7e3bc430aae0a46cbcf04b9eacc92ddc'}
+  - {seq: 15, filename: KR6l0013_015.yaml, hash: 'sha256:80de35b9116a7641a98b7056a272781bb134ef71c82fa99cc56e9dbfc1db7678'}
+  - {seq: 16, filename: KR6l0013_016.yaml, hash: 'sha256:618a33620536d7500f5307575586be6ae728132f7050145b5e8c763a1000e6f4'}
+  - {seq: 17, filename: KR6l0013_017.yaml, hash: 'sha256:59c57393c61dd28f8156ba3fdae54bbbc63fb6aedab4af95f1c51d95d747504e'}
+  - {seq: 18, filename: KR6l0013_018.yaml, hash: 'sha256:477dc06903761dd0f666c3248cd60854b6fe146d22d396455ef1f5f48bacd1fe'}
+  - {seq: 19, filename: KR6l0013_019.yaml, hash: 'sha256:bb5abd0331944db97368c843031d06dc27797c8baf44e68070c596d41b8f7e98'}
+  - {seq: 20, filename: KR6l0013_020.yaml, hash: 'sha256:e4a3c30cf1d8e1b7adc9b6f2d7088c46d00f99adb2991cdb63430a15b8527c3f'}
+  - {seq: 21, filename: KR6l0013_021.yaml, hash: 'sha256:45c730da2953fab0f67e4ef2249b706a6c048acd320d1cf255c250164362ca77'}
+  - {seq: 22, filename: KR6l0013_022.yaml, hash: 'sha256:bade76855440206cf0b6a02d10fc1bbcae935dd3ce258ad6ae695b704c807896'}
+  - {seq: 23, filename: KR6l0013_023.yaml, hash: 'sha256:fd8e4b69301161485fd8cb920c8f208c26dc7c38af0647f21c8cc18db7603b58'}
+  - {seq: 24, filename: KR6l0013_024.yaml, hash: 'sha256:c1c54ae7386ca366fe361ac214267057d1e4baf432b7cf82db799624297969cf'}
+  - {seq: 25, filename: KR6l0013_025.yaml, hash: 'sha256:0c89c1906817d55cd55094064a93200747592efb7e552638dc344084767ba1ac'}
+  - {seq: 26, filename: KR6l0013_026.yaml, hash: 'sha256:c708b54658355cf955317166d6a1c55ee2ce47d7dbf2189a6268b6b6c4de2afd'}
+  - {seq: 27, filename: KR6l0013_027.yaml, hash: 'sha256:533e02244c236cc0ee0726c674470953e6adf2328034ff12c711e333f1fdef30'}
+  - {seq: 28, filename: KR6l0013_028.yaml, hash: 'sha256:4f5f263ddf9e612b44a06f4b851d4631a62b10d25e18db66bc20fdfeb1334a95'}
+  - {seq: 29, filename: KR6l0013_029.yaml, hash: 'sha256:2aa4efed025f4628028854f4ca304c397f053335c86b41733f0be034a566f740'}
+  - {seq: 30, filename: KR6l0013_030.yaml, hash: 'sha256:ad7fa606c21dae5b9da85315793d1c0ac624bcb06106bdf80131fee902f3d723'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6l0013_000.markers.yaml, hash: 'sha256:63e8b19a8a532025108df76124ee27e9e15e4bb1374f144335bfb876a5d5ffa9'}
+  - {seq: 1, role: markers, filename: assets/KR6l0013_001.markers.yaml, hash: 'sha256:998902e6c0f3d47badf1136dd5cf5a5076eae2bba10f8c39d128834abab5e113'}
+  - {seq: 2, role: markers, filename: assets/KR6l0013_002.markers.yaml, hash: 'sha256:58e1110545200b2d939d7f03313c38b896d994960b81c65d92f1320483ccea00'}
+  - {seq: 3, role: markers, filename: assets/KR6l0013_003.markers.yaml, hash: 'sha256:d8ab9b0b3d1c78b122ca00a92ba96252e625c137c58bafe92397949a234b792d'}
+  - {seq: 4, role: markers, filename: assets/KR6l0013_004.markers.yaml, hash: 'sha256:a0359a5018d46f687211d086e7c7332cb686cd56f9f6c599e41042fb43be7015'}
+  - {seq: 5, role: markers, filename: assets/KR6l0013_005.markers.yaml, hash: 'sha256:92d0f4c62d13c122e1481aee49bd351165b05faacd2db16b2e3de85d8db58eef'}
+  - {seq: 6, role: markers, filename: assets/KR6l0013_006.markers.yaml, hash: 'sha256:f74efa523c4a3224303a39deb59f77ef0ce313f882fbfc9ff3c964449fa89636'}
+  - {seq: 7, role: markers, filename: assets/KR6l0013_007.markers.yaml, hash: 'sha256:4fd50f96d5e83bac823e90b3e0d25541a4a6e6d7d55fbbf0620793d633e7b9b7'}
+  - {seq: 8, role: markers, filename: assets/KR6l0013_008.markers.yaml, hash: 'sha256:8323838c4e9461899ae4cba6b68d8adf3065061c6f20550b35a1a7359480e52d'}
+  - {seq: 9, role: markers, filename: assets/KR6l0013_009.markers.yaml, hash: 'sha256:24bafc99b277b0f05806a51a1864139aa5d0fc80dcf33e733b015dfdec1464fa'}
+  - {seq: 10, role: markers, filename: assets/KR6l0013_010.markers.yaml, hash: 'sha256:7ace136f3b4b83f134dc510eb087e9a2938375e1bef6dfff4e9b3bbfb3c2471f'}
+  - {seq: 11, role: markers, filename: assets/KR6l0013_011.markers.yaml, hash: 'sha256:569157b735f740bac3f3f8032b9b9b0cbec1ce0d582520d8c89fa54c6a20d6c1'}
+  - {seq: 12, role: markers, filename: assets/KR6l0013_012.markers.yaml, hash: 'sha256:67c2d9e0d832e47ef6e66eef6d2dd6f5d3cc807047b4fac894c92a84d5ba64e9'}
+  - {seq: 13, role: markers, filename: assets/KR6l0013_013.markers.yaml, hash: 'sha256:14ffb2dba0f684b6b892acfc0797318f4443b263a0b54a010f4cb0ae97541dd5'}
+  - {seq: 14, role: markers, filename: assets/KR6l0013_014.markers.yaml, hash: 'sha256:668797b8c1a2ea252cab04d03f7e683a2a51b38a11deda7569241744158b9ab2'}
+  - {seq: 15, role: markers, filename: assets/KR6l0013_015.markers.yaml, hash: 'sha256:0f86d78b2b599a5e440c73de2dd9caf89f9e0064bd8a8d10bac09fa10769c7da'}
+  - {seq: 16, role: markers, filename: assets/KR6l0013_016.markers.yaml, hash: 'sha256:3faf84f9783199fb074c54662d0b0fd2a60f7be5450712bf625e54dc3c4385fc'}
+  - {seq: 17, role: markers, filename: assets/KR6l0013_017.markers.yaml, hash: 'sha256:b485e2abea93e47ee38861ecc4ce7113bef38e563bac6108442dd1899bdfd245'}
+  - {seq: 18, role: markers, filename: assets/KR6l0013_018.markers.yaml, hash: 'sha256:10ea18685eefa8b57610e0be3116b6f0d80de0cda21c71d9017efe83074384f2'}
+  - {seq: 19, role: markers, filename: assets/KR6l0013_019.markers.yaml, hash: 'sha256:4a51eab4b5ebc3bea0233cd7be582ded2f91a51a5653e9235c9643de9e85d9db'}
+  - {seq: 20, role: markers, filename: assets/KR6l0013_020.markers.yaml, hash: 'sha256:83903552363183e9d350e443220eccb15e915381a3c7d0545bcb85997834b3a2'}
+  - {seq: 21, role: markers, filename: assets/KR6l0013_021.markers.yaml, hash: 'sha256:6fc13b06be5b699e15765b6f05f8b5947f4b29ce71ea41e391e740dbc3c29f20'}
+  - {seq: 23, role: markers, filename: assets/KR6l0013_023.markers.yaml, hash: 'sha256:6825685895b527fa62d89cbf610922264b7ef3787129a8d5b57160b4803573fe'}
+  - {seq: 25, role: markers, filename: assets/KR6l0013_025.markers.yaml, hash: 'sha256:c1fa5dc2596a3187a4534b7709a644ffb29bcb38f05ed5829f15da95ba8949ce'}
+  - {seq: 26, role: markers, filename: assets/KR6l0013_026.markers.yaml, hash: 'sha256:ef5a472a18f1aba395a7d8429c3fdcca79f6ee0d0b0d3161e82bd4277f9429fb'}
+  - {seq: 27, role: markers, filename: assets/KR6l0013_027.markers.yaml, hash: 'sha256:fb18640bcc9893b55e3920906adb9d541a37b6c9c56b23234b2b7bae7692b5c8'}
+  - {seq: 28, role: markers, filename: assets/KR6l0013_028.markers.yaml, hash: 'sha256:0683b15b18b9968cb6e541ef554484668b56d4650f6ea1f0cdf5d2f703c26354'}
+  - {seq: 29, role: markers, filename: assets/KR6l0013_029.markers.yaml, hash: 'sha256:7cf5300061ed68a8e83383a8daeea8c65bb706f07d324616c38fd0a90c662615'}
+  - {seq: 30, role: markers, filename: assets/KR6l0013_030.markers.yaml, hash: 'sha256:11d2339ee388959964b7cf8ed36f51d02c9c9dee91c72160ee35963de7f4f3c1'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6l0013_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6l0013_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 12486
+  label: 舍利弗阿毘曇論卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6l0013_T_001-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 問分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6l0013_T_001-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: 1 入品
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6l0013_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 12399
+  label: 舍利弗阿毘曇論卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6l0013_T_002-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 2 界品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6l0013_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 14040
+  label: 舍利弗阿毘曇論卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6l0013_T_003-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 3 陰品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6l0013_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 10493
+  label: 舍利弗阿毘曇論卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6l0013_T_004-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 4 四聖諦品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6l0013_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 11793
+  label: 舍利弗阿毘曇論卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6l0013_T_005-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 5 根品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6l0013_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 9747
+  label: 舍利弗阿毘曇論卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6l0013_T_006-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 6 七覺品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6l0013_T_006-mulu-2
+    span:
+    - body
+    - 2840
+    - 2840
+  label: 7 不善根品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6l0013_T_006-mulu-3
+    span:
+    - body
+    - 4054
+    - 4054
+  label: 8 善根品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6l0013_T_006-mulu-4
+    span:
+    - body
+    - 6511
+    - 6511
+  label: 9 大品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6l0013_T_006-mulu-5
+    span:
+    - body
+    - 7793
+    - 7793
+  label: 10 優婆塞品
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6l0013_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 12672
+  label: 舍利弗阿毘曇論卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6l0013_T_007-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 非問分
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6l0013_T_007-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: 1 界品
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6l0013_T_007-mulu-3
+    span:
+    - body
+    - 5655
+    - 5655
+  label: 2 業品
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6l0013_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 6853
+  label: 舍利弗阿毘曇論卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6l0013_T_008-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 3 人品
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6l0013_T_009-juan-start
+    span:
+    - body
+    - 0
+    - 8918
+  label: 舍利弗阿毘曇論卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6l0013_T_009-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 4 智品
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6l0013_T_009-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6l0013_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 5108
+  label: 舍利弗阿毘曇論卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6l0013_T_011-juan-start
+    span:
+    - body
+    - 0
+    - 8853
+  label: 舍利弗阿毘曇論卷第十一
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6l0013_T_012-juan-start
+    span:
+    - body
+    - 0
+    - 9264
+  label: 舍利弗阿毘曇論卷第十二
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6l0013_T_012-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 5 緣品
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6l0013_T_013-juan-start
+    span:
+    - body
+    - 0
+    - 10285
+  label: 舍利弗阿毘曇論卷第十三
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6l0013_T_013-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 6 念處品
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6l0013_T_013-mulu-2
+    span:
+    - body
+    - 5873
+    - 5873
+  label: 7 正勤品
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6l0013_T_013-mulu-3
+    span:
+    - body
+    - 6570
+    - 6570
+  label: 8 神足品
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6l0013_T_014-juan-start
+    span:
+    - body
+    - 0
+    - 7046
+  label: 舍利弗阿毘曇論卷第十四
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6l0013_T_014-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 9 禪品
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6l0013_T_015-juan-start
+    span:
+    - body
+    - 0
+    - 9772
+  label: 舍利弗阿毘曇論卷第十五
+  type: juan
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6l0013_T_015-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 10 道品
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6l0013_T_015-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6l0013_T_016-juan-start
+    span:
+    - body
+    - 0
+    - 9729
+  label: 舍利弗阿毘曇論卷第十六
+  type: juan
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6l0013_T_017-juan-start
+    span:
+    - body
+    - 0
+    - 10544
+  label: 舍利弗阿毘曇論卷第十七
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6l0013_T_018-juan-start
+    span:
+    - body
+    - 0
+    - 6615
+  label: 舍利弗阿毘曇論卷第十八
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6l0013_T_018-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 11 煩惱品
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6l0013_T_018-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6l0013_T_019-juan-start
+    span:
+    - body
+    - 0
+    - 6006
+  label: 舍利弗阿毘曇論卷第十九
+  type: juan
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6l0013_T_020-juan-start
+    span:
+    - body
+    - 0
+    - 8173
+  label: 舍利弗阿毘曇論卷第二十
+  type: juan
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6l0013_T_021-juan-start
+    span:
+    - body
+    - 0
+    - 9066
+  label: 舍利弗阿毘曇論卷第二十一
+  type: juan
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6l0013_T_021-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 攝相應分
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6l0013_T_021-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: 1 攝品
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6l0013_T_021-mulu-3
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6l0013_T_022-juan-start
+    span:
+    - body
+    - 0
+    - 5974
+  label: 舍利弗阿毘曇論卷第二十二
+  type: juan
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6l0013_T_023-juan-start
+    span:
+    - body
+    - 0
+    - 3167
+  label: 舍利弗阿毘曇論卷第二十三
+  type: juan
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6l0013_T_023-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 2 相應品
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6l0013_T_023-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6l0013_T_024-juan-start
+    span:
+    - body
+    - 0
+    - 7100
+  label: 舍利弗阿毘曇論卷第二十四
+  type: juan
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6l0013_T_025-juan-start
+    span:
+    - body
+    - 0
+    - 9251
+  label: 舍利弗阿毘曇論卷第二十五
+  type: juan
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6l0013_T_025-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 緒分
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6l0013_T_025-mulu-2
+    span:
+    - body
+    - 17
+    - 17
+  label: 1 遍品
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6l0013_T_026-juan-start
+    span:
+    - body
+    - 0
+    - 10262
+  label: 舍利弗阿毘曇論卷第二十六
+  type: juan
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6l0013_T_026-mulu-1
+    span:
+    - body
+    - 1735
+    - 1735
+  label: 2 因品
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6l0013_T_026-mulu-2
+    span:
+    - body
+    - 4033
+    - 4033
+  label: 3 名色品
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6l0013_T_026-mulu-3
+    span:
+    - body
+    - 5545
+    - 5545
+  label: 4 假結品
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6l0013_T_027-juan-start
+    span:
+    - body
+    - 0
+    - 10463
+  label: 舍利弗阿毘曇論卷第二十七
+  type: juan
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6l0013_T_027-mulu-1
+    span:
+    - body
+    - 1026
+    - 1026
+  label: 5 行品
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6l0013_T_027-mulu-2
+    span:
+    - body
+    - 1521
+    - 1521
+  label: 6 觸品
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6l0013_T_027-mulu-3
+    span:
+    - body
+    - 5221
+    - 5221
+  label: 7 假心品
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6l0013_T_027-mulu-4
+    span:
+    - body
+    - 8717
+    - 8717
+  label: 8 十不善業道品
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6l0013_T_027-mulu-5
+    span:
+    - body
+    - 9617
+    - 9617
+  label: 9 十善業道品
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6l0013_T_028-juan-start
+    span:
+    - body
+    - 0
+    - 9303
+  label: 舍利弗阿毘曇論卷第二十八
+  type: juan
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6l0013_T_028-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 10 定品
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6l0013_T_029-juan-start
+    span:
+    - body
+    - 0
+    - 8668
+  label: 舍利弗阿毘曇論卷第二十九
+  type: juan
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6l0013_T_030-juan-start
+    span:
+    - body
+    - 0
+    - 7335
+  label: 舍利弗阿毘曇論卷第三十
+  type: juan
+  level: 1
+hash: sha256:80a50040957db859aa03c4e8b7b3526ebfae039a88a9ea95d0bc908937f6e769
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
