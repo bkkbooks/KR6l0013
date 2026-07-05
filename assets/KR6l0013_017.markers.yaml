@@ -602,7 +602,6 @@ markers:
   - {type: line-break, offset: 2371, content: '', id: KR6l0013_T_017-0640b07, ed: T, 'n': 0640b07}
   - {type: punctuation, offset: 2373, content: 。, id: KR6l0013_T_017-bkkpn416}
   - {type: punctuation, offset: 2378, content: ，, id: KR6l0013_T_017-bkkpn417}
-  - {type: substitution, offset: 2380, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 2382, content: 、, id: KR6l0013_T_017-bkkpn418}
   - {type: punctuation, offset: 2384, content: 、, id: KR6l0013_T_017-bkkpn419}
   - {type: punctuation, offset: 2387, content: 、, id: KR6l0013_T_017-bkkpn420}
@@ -2661,20 +2660,13 @@ markers:
   - {type: punctuation, offset: 10472, content: ，, id: KR6l0013_T_017-bkkpn1914}
   - {type: punctuation, offset: 10480, content: 。, id: KR6l0013_T_017-bkkpn1915}
   - {type: line-break, offset: 10483, content: '', id: KR6l0013_T_017-0645c27, ed: T, 'n': 0645c27}
-  - {type: substitution, offset: 10486, original: 毘, replacement: 毗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4510}}
-  - {type: substitution, offset: 10489, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 10491, content: 、, id: KR6l0013_T_017-bkkpn1916}
-  - {type: substitution, offset: 10494, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 10496, content: ，, id: KR6l0013_T_017-bkkpn1917}
   - {type: line-break, offset: 10500, content: '', id: KR6l0013_T_017-0645c28, ed: T, 'n': 0645c28}
-  - {type: substitution, offset: 10501, original: 餚, replacement: 肴, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0552}}
-  - {type: substitution, offset: 10502, original: 饍, replacement: 膳, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-2512}}
-  - {type: substitution, offset: 10505, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 10507, content: 。, id: KR6l0013_T_017-bkkpn1918}
   - {type: punctuation, offset: 10511, content: ，, id: KR6l0013_T_017-bkkpn1919}
   - {type: punctuation, offset: 10515, content: 、, id: KR6l0013_T_017-bkkpn1920}
   - {type: line-break, offset: 10517, content: '', id: KR6l0013_T_017-0645c29, ed: T, 'n': 0645c29}
-  - {type: substitution, offset: 10523, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 10525, content: ，, id: KR6l0013_T_017-bkkpn1921}
   - {type: variant, offset: 10527, length: 1, content: 三, 宮: 二}
   - {type: page-break, offset: 10533, content: '', id: KR6l0013_T_017-0646a, 'n': 0646a, ed: T, source_xml_id: T28.1548.0646a}
@@ -2687,4 +2679,4 @@ markers:
   - {type: line-break, offset: 10544, content: '', id: KR6l0013_T_017-0646a04, ed: T, 'n': 0646a04}
   - {type: line-break, offset: 10544, content: '', id: KR6l0013_T_017-0646a05, ed: T, 'n': 0646a05}
   back: []
-hash: sha256:b485e2abea93e47ee38861ecc4ce7113bef38e563bac6108442dd1899bdfd245
+hash: sha256:2b8a673787c085a3a52a82f0a2cb5280bb6661eca44d839d1fdd4ee8aceb5f23
