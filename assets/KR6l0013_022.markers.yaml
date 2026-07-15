@@ -332,6 +332,7 @@ markers:
   - {type: punctuation, offset: 1279, content: 。, id: KR6l0013_T_022-bkkpn244}
   - {type: line-break, offset: 1281, content: '', id: KR6l0013_T_022-0668b04, ed: T, 'n': 0668b04}
   - {type: punctuation, offset: 1282, content: ，, id: KR6l0013_T_022-bkkpn245}
+  - {type: substitution, offset: 1285, original: 說, replacement: 説, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19811}}
   - {type: punctuation, offset: 1286, content: 。, id: KR6l0013_T_022-bkkpn246}
   - {type: line-break, offset: 1298, content: '', id: KR6l0013_T_022-0668b05, ed: T, 'n': 0668b05}
   - {type: xml-element, offset: 1298, content: '', id: KR6l0013_T_022-bkkxmlele1, name: note, role: open, attrs: {place: inline}}
@@ -985,6 +986,7 @@ markers:
   - {type: punctuation, offset: 4026, content: 。, id: KR6l0013_T_022-bkkpn711}
   - {type: punctuation, offset: 4029, content: 。, id: KR6l0013_T_022-bkkpn712}
   - {type: line-break, offset: 4035, content: '', id: KR6l0013_T_022-0670a24, ed: T, 'n': 0670a24}
+  - {type: substitution, offset: 4037, original: 說, replacement: 説, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19811}}
   - {type: punctuation, offset: 4038, content: 。, id: KR6l0013_T_022-bkkpn713}
   - {type: xml-element, offset: 4050, content: '', id: KR6l0013_T_022-bkkxmlele5, name: note, role: open, attrs: {place: inline}}
   - {type: variant, offset: 4052, length: 1, content: 竟, 宋: '', 元: '', 明: '', 宮: ''}
@@ -1530,4 +1532,4 @@ markers:
   - {type: line-break, offset: 5974, content: '', id: KR6l0013_T_022-0671c01, ed: T, 'n': 0671c01}
   - {type: line-break, offset: 5974, content: '', id: KR6l0013_T_022-0671c02, ed: T, 'n': 0671c02}
   back: []
-hash: sha256:e6ecd41a29371154c2872da51e525da2a276aeb07866f9b0f621dd7c2a970f18
+hash: sha256:2c6cb12da585f434f63465bd34c8b5b576dc957a107608a18af11db459de5ff4

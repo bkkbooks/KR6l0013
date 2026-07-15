@@ -7,6 +7,7 @@ markers:
   - {type: xml-element, offset: 0, content: '', id: pT28p0674a0701, name: p, role: open, attrs: {'xml:id': pT28p0674a0701}}
   - {type: variant, offset: 2, length: 1, content: 二, 宋: 一, 元: 一, 明: 一, 宮: 一}
   - {type: punctuation, offset: 7, content: ，, id: KR6l0013_T_024-bkkpn1}
+  - {type: substitution, offset: 9, original: 說, replacement: 説, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19811}}
   - {type: punctuation, offset: 10, content: 。, id: KR6l0013_T_024-bkkpn2}
   - {type: punctuation, offset: 13, content: ，, id: KR6l0013_T_024-bkkpn3}
   - {type: line-break, offset: 15, content: '', id: KR6l0013_T_024-0674a08, ed: T, 'n': 0674a08}
@@ -644,6 +645,7 @@ markers:
   - {type: line-break, offset: 1402, content: '', id: KR6l0013_T_024-0675a12, ed: T, 'n': 0675a12}
   - {type: punctuation, offset: 1407, content: 。, id: KR6l0013_T_024-bkkpn482}
   - {type: punctuation, offset: 1410, content: ，, id: KR6l0013_T_024-bkkpn483}
+  - {type: substitution, offset: 1412, original: 說, replacement: 説, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19811}}
   - {type: punctuation, offset: 1413, content: 。, id: KR6l0013_T_024-bkkpn484}
   - {type: xml-element, offset: 1413, content: '', id: pT28p0675a1101_end, name: p, role: close, attrs: {'xml:id': pT28p0675a1101}}
   - {type: line-break, offset: 1413, content: '', id: KR6l0013_T_024-0675a13, ed: T, 'n': 0675a13}
@@ -3021,4 +3023,4 @@ markers:
   - {type: line-break, offset: 7100, content: '', id: KR6l0013_T_024-0679b01, ed: T, 'n': 0679b01}
   - {type: line-break, offset: 7100, content: '', id: KR6l0013_T_024-0679b02, ed: T, 'n': 0679b02}
   back: []
-hash: sha256:4929a991e40a22c48d487c5b91cec932181f36155bf69bfcd0b9fa78d7fc7f1f
+hash: sha256:7a05381bd1fa96695426147808b32f5355b256f123dede4904cfcd19a1dc70cc
