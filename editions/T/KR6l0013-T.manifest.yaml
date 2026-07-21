@@ -19,7 +19,7 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6l0013_000-T.yaml, hash: 'sha256:d3bf8723ff0763a6aee7965b3f2ae751cabb55ba98d1345561abc22c4e8778bd'}
+  - {seq: 0, filename: KR6l0013_000-T.yaml, hash: 'sha256:f7999f2b5dc047d53316c3d8429cdbc1043e5acc7b8ebf5c394303560681cc61'}
   - {seq: 1, filename: KR6l0013_001-T.yaml, hash: 'sha256:a04c15a2a7ac1dcd29a98836fbbf189c0eab398e7c14edb7b6266dcf6340b226'}
   - {seq: 2, filename: KR6l0013_002-T.yaml, hash: 'sha256:927bb34cc0d25dee35bd784e3bae6aa44de24e78ebfec822f89dbee47aece418'}
   - {seq: 3, filename: KR6l0013_003-T.yaml, hash: 'sha256:d2f9d03ef4b5515fe0433474ea3c5197e0de23a30820e764e46b0f15ac01c9c6'}
@@ -51,7 +51,7 @@ assets:
   - {seq: 29, filename: KR6l0013_029-T.yaml, hash: 'sha256:d94b6524a8d5070d3e141add1f00c84041b6959b1aea27f6cbb6b2f33f692cc7'}
   - {seq: 30, filename: KR6l0013_030-T.yaml, hash: 'sha256:4d693744a583a63deb89852bd9c5cced89cff04d87bf68b19460e58311d3eb58'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6l0013_000-T.markers.yaml, hash: 'sha256:81fbfcb8e9aa2c687171f407325a3c3dfc1928599337af9752e9403d84c252d6'}
+  - {seq: 0, role: markers, filename: assets/KR6l0013_000-T.markers.yaml, hash: 'sha256:1c0db512ee63020df1241671109f7db84b3f44d9911bc6917e1355ca3d845d38'}
   - {seq: 1, role: markers, filename: assets/KR6l0013_001-T.markers.yaml, hash: 'sha256:8c662a41b6b08cf0deafb0ad4ad7371828b048d69285f5058b765bdbe7186c57'}
   - {seq: 2, role: markers, filename: assets/KR6l0013_002-T.markers.yaml, hash: 'sha256:aa66751a5f6feff0edca079fe52f001866a396c5d911ba3954d183cf36bbd238'}
   - {seq: 3, role: markers, filename: assets/KR6l0013_003-T.markers.yaml, hash: 'sha256:f7b1ac315fed101a0cb183087e2cf3dbc3d5f9081d2f1848020859787448fe11'}
@@ -87,7 +87,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6l0013_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -813,4 +813,4 @@ table_of_contents:
   label: 舍利弗阿毘曇論卷第三十
   type: juan
   level: 1
-hash: sha256:d05804864c0e04f577f9b9fc95090019f03584d4df6397106f8c569a86d9a278
+hash: sha256:c0a5a0778f618b3bae97fe85420487462019c99d608d57f9ca5bae73af25daf2
